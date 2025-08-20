@@ -101,3 +101,4 @@ The application starts with an empty vendor list. All vendor data is stored in b
 ---
 
 **Built with ❤️ using React and TailwindCSS**
+"# vendor_management" 
